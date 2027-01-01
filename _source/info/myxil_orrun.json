@@ -1,0 +1,1 @@
+{"name": "myxil_orrun", "category": "characters", "tris": {"body": 42000, "pants": 11699, "boots": 9100, "heavy_armor": 38990, "hair": 7696, "fungus": 52602}, "texture": "2048 body/heavy_armor, 1024 rest", "size_m": [1.971, 0.525, 2.294], "bones": 61, "parts": ["body", "pants", "boots", "heavy_armor", "hair", "fungus"]}

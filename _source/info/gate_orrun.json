@@ -1,0 +1,1 @@
+{"name": "gate_orrun", "category": "buildings", "tris": 30190, "texture": 4096, "size_m": [7.64, 3.664, 6.637], "parts": ["gate_orrun_body", "gate_orrun_door_left", "gate_orrun_door_right"]}

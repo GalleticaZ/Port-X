@@ -1,0 +1,1 @@
+{"name": "gate_human", "category": "buildings", "tris": 5488, "texture": 4096, "size_m": [6.2, 1.217, 4.45], "parts": ["gate_human_body", "gate_human_door_left", "gate_human_door_right"]}

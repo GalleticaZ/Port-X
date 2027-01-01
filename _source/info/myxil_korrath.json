@@ -1,0 +1,1 @@
+{"name": "myxil_korrath", "category": "characters", "tris": {"body": 42000, "worn_top": 11697, "pants": 11698, "boots": 9098, "fungus": 56516}, "texture": "2048 body/heavy_armor, 1024 rest", "size_m": [1.83, 1.415, 1.971], "bones": 42, "parts": ["body", "worn_top", "pants", "boots", "fungus"]}
